@@ -1,1 +1,0 @@
-# TAM-SANG-JARN-DED
