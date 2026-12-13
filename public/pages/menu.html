@@ -1,0 +1,81 @@
+<section class="container py-4">
+  <h1 class="h3 fw-bold mb-3">เมนูอาหารตามสั่ง</h1>
+
+  <div class="row g-2 mb-4">
+    <div class="col-12 col-md-6">
+      <input id="searchInput" type="text" class="form-control" placeholder="ค้นหาชื่อเมนูตามสั่ง..." />
+    </div>
+    <div class="col-6 col-md-3">
+      <select id="sortSelect" class="form-select">
+        <option value="newest">เรียงตาม: ล่าสุด</option>
+        <option value="priceAsc">ราคา: น้อยไปมาก</option>
+        <option value="priceDesc">ราคา: มากไปน้อย</option>
+      </select>
+    </div>
+    <div class="col-6 col-md-3">
+      <button id="resetFilterBtn" class="btn btn-outline-secondary w-100" type="button">ล้างตัวกรอง</button>
+    </div>
+  </div>
+
+  <div class="row g-4">
+    <aside class="col-12 col-md-3">
+      <div class="card">
+        <div class="card-body">
+          <h2 class="h6 fw-bold mb-3">หมวดหมู่</h2>
+          <div id="categoryList" class="list-group list-group-flush">
+            <button type="button" class="list-group-item list-group-item-action active" data-category="ทั้งหมด">ทั้งหมด</button>
+            <button type="button" class="list-group-item list-group-item-action" data-category="โปรโมชั่นวันนี้">โปรโมชั่นวันนี้</button>
+            <button type="button" class="list-group-item list-group-item-action" data-category="สำหรับคุณ">สำหรับคุณ</button>
+            <button type="button" class="list-group-item list-group-item-action" data-category="อาหารคาว">อาหารคาว</button>
+            <button type="button" class="list-group-item list-group-item-action" data-category="ของหวาน">ของหวาน</button>
+            <button type="button" class="list-group-item list-group-item-action" data-category="เครื่องดื่ม">เครื่องดื่ม</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="col-12 col-md-9">
+      <div id="menuGrid" class="row g-3"></div>
+    </div>
+  </div>
+
+  <div class="row g-4 mt-5 pt-4 border-top">
+    <div class="col-12 col-lg-5">
+      <div class="card bg-light border-0 h-100">
+        <div class="card-body">
+          <h2 class="h5 fw-bold mb-3">ข้อมูลร้าน</h2>
+          <div class="bg-secondary-subtle border rounded p-4 text-center text-muted mb-3">ภาพตำแหน่งร้าน GPS</div>
+          <p class="fw-bold mb-1">ข้อมูลที่อยู่ร้าน</p>
+          <p class="text-muted small mb-3">ย่านตามสั่งจานเด็ด พร้อมบริการรับออเดอร์และจัดส่ง</p>
+          <p class="fw-bold mb-1">เวลาทำการ</p>
+          <p class="text-muted small mb-0">จันทร์ - ศุกร์: 09:30 - 21:30<br>เสาร์ - อาทิตย์: 10:00 - 20:30</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-lg-7">
+      <div class="card bg-secondary-subtle border-0 h-100">
+        <div class="card-body">
+          <h2 class="h5 fw-bold mb-3">รีวิวจากลูกค้า</h2>
+          <div class="row align-items-center mb-3">
+            <div class="col-4 text-center">
+              <div class="display-6 fw-bold">4.9</div>
+              <div class="text-muted small">จากผู้สั่งจริง</div>
+            </div>
+            <div class="col-8">
+              <div class="progress mb-1" style="height: 8px;"><div class="progress-bar bg-dark" style="width: 90%"></div></div>
+              <div class="progress mb-1" style="height: 8px;"><div class="progress-bar bg-dark" style="width: 70%"></div></div>
+              <div class="progress mb-1" style="height: 8px;"><div class="progress-bar bg-dark" style="width: 50%"></div></div>
+              <div class="progress mb-1" style="height: 8px;"><div class="progress-bar bg-dark" style="width: 30%"></div></div>
+              <div class="progress" style="height: 8px;"><div class="progress-bar bg-dark" style="width: 15%"></div></div>
+            </div>
+          </div>
+          <div class="bg-white rounded p-3">
+            <div class="fw-bold small">ลูกค้าประจำ · ★★★★★</div>
+            <p class="small text-muted mb-0">ผัดกะเพราหอมกลิ่นกระทะ ให้เยอะสมชื่อตามสั่งจานเด็ด</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
