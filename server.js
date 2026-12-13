@@ -1,3 +1,12 @@
+require('dotenv').config();
+const express = require('express');
+const mongoose = require('mongoose');
+const path = require('path');
+const MenuItem = require('./models/MenuItem');
+
+const app = express();
+const PORT = process.env.PORT || 3000;
+const MONGO_URI = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/tam_sang_jarn_ded';
 console.log('Starting server.js...');
 const express = require('express');
 const mongoose = require('mongoose');
@@ -39,3 +48,4 @@ app.delete('/api/menus/:id', async (req, res) => {
 app.listen(PORT, () => {
   console.log(`Server running at http://localhost:${PORT}`);
 });
+
